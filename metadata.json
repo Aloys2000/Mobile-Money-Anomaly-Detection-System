@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Money Anomaly Detection System",
+  "description": "A mathematically grounded, high-performance real-time anomaly detection system prototype for Ugandan mobile money transactions, aligning with Bank of Uganda (BOU) regulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
